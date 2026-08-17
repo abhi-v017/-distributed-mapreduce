@@ -1,0 +1,48 @@
+syntax = "proto3";
+
+package mapreduce;
+
+// The coordinator is the only thing workers ever talk to.
+service Coordinator {
+  // A worker calls this whenever it's idle, asking for something to do.
+  rpc RequestTask (TaskRequest) returns (TaskReply);
+  // A worker calls this after finishing whatever task it was given.
+  rpc ReportTaskDone (TaskDoneRequest) returns (TaskDoneReply);
+}
+
+enum TaskType {
+  MAP = 0;
+  REDUCE = 1;
+  // WAIT means "no task free right now, ask again shortly" — used when
+  // all remaining tasks are already IN_PROGRESS with some other worker.
+  WAIT = 2;
+  // DONE means the whole job is finished — worker should exit its loop.
+  DONE = 3;
+}
+
+message TaskRequest {
+  string worker_id = 1;
+}
+
+message TaskReply {
+  TaskType task_type = 1;
+  int32 task_id = 2;
+  // For MAP: the single input shard file to read.
+  // For REDUCE: unused — the worker derives which intermediate files to
+  // read itself from task_id + n_map.
+  string input_file = 3;
+  // Total number of map tasks and reduce tasks in this job. Workers need
+  // both numbers to know how many intermediate files to expect/write.
+  int32 n_map = 4;
+  int32 n_reduce = 5;
+}
+
+message TaskDoneRequest {
+  string worker_id = 1;
+  TaskType task_type = 2;
+  int32 task_id = 3;
+}
+
+message TaskDoneReply {
+  bool ack = 1;
+}

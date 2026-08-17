@@ -1,0 +1,4 @@
+[worker-2e11e7ef] starting (job=wordcount)
+[worker-2e11e7ef] running MAP task 7
+[worker-2e11e7ef] running MAP task 12
+[worker-2e11e7ef] job done, exiting

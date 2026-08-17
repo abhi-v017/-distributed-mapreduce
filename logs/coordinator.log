@@ -1,0 +1,44 @@
+[coordinator] 16 map tasks, 4 reduce tasks
+[coordinator] listening on :50051
+[coordinator] assigned MAP task 0 to worker-52f14edf
+[coordinator] assigned MAP task 1 to worker-b5868a65
+[coordinator] assigned MAP task 2 to worker-3fd47af2
+[coordinator] assigned MAP task 3 to worker-0bb169a4
+[coordinator] assigned MAP task 4 to worker-bf60f7bf
+[coordinator] assigned MAP task 5 to worker-5da644aa
+[coordinator] assigned MAP task 6 to worker-e10a2f81
+[coordinator] assigned MAP task 7 to worker-2e11e7ef
+[coordinator] task 0 (MAP) completed by worker-52f14edf
+[coordinator] assigned MAP task 8 to worker-52f14edf
+[coordinator] task 3 (MAP) completed by worker-0bb169a4
+[coordinator] assigned MAP task 9 to worker-0bb169a4
+[coordinator] task 1 (MAP) completed by worker-b5868a65
+[coordinator] assigned MAP task 10 to worker-b5868a65
+[coordinator] task 4 (MAP) completed by worker-bf60f7bf
+[coordinator] assigned MAP task 11 to worker-bf60f7bf
+[coordinator] task 7 (MAP) completed by worker-2e11e7ef
+[coordinator] task 6 (MAP) completed by worker-e10a2f81
+[coordinator] assigned MAP task 12 to worker-2e11e7ef
+[coordinator] assigned MAP task 13 to worker-e10a2f81
+[coordinator] task 2 (MAP) completed by worker-3fd47af2
+[coordinator] assigned MAP task 14 to worker-3fd47af2
+[coordinator] task 5 (MAP) completed by worker-5da644aa
+[coordinator] assigned MAP task 15 to worker-5da644aa
+[coordinator] task 8 (MAP) completed by worker-52f14edf
+[coordinator] task 9 (MAP) completed by worker-0bb169a4
+[coordinator] task 10 (MAP) completed by worker-b5868a65
+[coordinator] task 13 (MAP) completed by worker-e10a2f81
+[coordinator] task 12 (MAP) completed by worker-2e11e7ef
+[coordinator] task 15 (MAP) completed by worker-5da644aa
+[coordinator] task 11 (MAP) completed by worker-bf60f7bf
+[coordinator] task 14 (MAP) completed by worker-3fd47af2
+[coordinator] all map tasks done -> switching to REDUCE phase
+[coordinator] assigned REDUCE task 0 to worker-3fd47af2
+[coordinator] task 0 (REDUCE) completed by worker-3fd47af2
+[coordinator] assigned REDUCE task 1 to worker-3fd47af2
+[coordinator] assigned REDUCE task 2 to worker-52f14edf
+[coordinator] assigned REDUCE task 3 to worker-0bb169a4
+[coordinator] task 1 (REDUCE) completed by worker-3fd47af2
+[coordinator] task 3 (REDUCE) completed by worker-0bb169a4
+[coordinator] task 2 (REDUCE) completed by worker-52f14edf
+[coordinator] JOB COMPLETE
